@@ -14,5 +14,5 @@ dependencies {
 
 application {
     // Tells it where your main method is
-    mainClass = 'FlappyBird.java'
+    mainClass = 'FlappyBirdBootstrap.java'
 }
